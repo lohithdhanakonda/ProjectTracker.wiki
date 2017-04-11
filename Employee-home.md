@@ -1,0 +1,1 @@
+![Employee home](https://cloud.githubusercontent.com/assets/23074579/24912739/a7907432-1eec-11e7-9a88-52adde87d8b1.PNG)
